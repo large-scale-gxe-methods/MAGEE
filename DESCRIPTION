@@ -12,6 +12,7 @@ Authors@R: c(person("Xinyu", "Wang", role = "aut", email = "xinyu.wang@uth.tmc.e
 	     person("Meta Platforms, Inc. and affiliates", role = "cph", comment = "Copyright holder of included Zstandard (zstd) library"))
 Description: Use a 'glmmkin' class object (GMMAT package) from the null model to perform generalized linear mixed model-based single-variant and variant set main effect tests, gene-environment interaction tests, and joint tests for association, as proposed in Wang et al. (2020) <DOI:10.1002/gepi.22351>.
 License: GPL (>= 3)
+SystemRequirements: zlib, libbz2
 Copyright: See COPYRIGHTS for details.
 Imports: Rcpp, Matrix, parallel, MASS, foreach, GMMAT, CompQuadForm,
         data.table
